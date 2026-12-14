@@ -12,7 +12,6 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: "NTR", 
 a { color: inherit; text-decoration: none; }
 .site-shell { min-height: 100vh; position: relative; isolation: isolate; overflow: hidden; }
 main { position: relative; z-index: 2; }
-.page-grid { position: fixed; inset: 0; z-index: -3; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(to bottom, black, transparent 80%); }
 .ambient { position: fixed; width: 42rem; height: 42rem; border-radius: 50%; filter: blur(110px); opacity: .13; z-index: -2; pointer-events: none; }
 .ambient-one { background: var(--violet); top: -14rem; right: -12rem; }
 .ambient-two { background: var(--coral); bottom: -18rem; left: -16rem; }

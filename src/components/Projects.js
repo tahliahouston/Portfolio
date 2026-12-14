@@ -4,9 +4,10 @@ import FadeInSection from "./FadeInSection";
 
 const projects = [
   {
-    title: "Sentiment Analysis",
-    description: "A Python app that allow users to input text and receive sentiment analysis results in real-time using AI",
-    languages: ["Python", "HTML"]
+    title: "Secret Santa Globe",
+    description: "A pixel-art Secret Santa experience where organizers create groups, invite participants, and reveal assignments through an animated snow globe.",
+    languages: ["React", "Firebase", "Firestore", "CSS"],
+    url: "https://secretsanta-1063c.web.app"
   },
   {
     title: "Weather App",
@@ -30,7 +31,14 @@ const Projects = () => {
     <div className="projects-container">
         
       {projects.map((project, index) => (
-        <div key={index} className="project-tile">
+        React.createElement(project.url ? 'a' : 'div', {
+          key: index,
+          className: `project-tile${project.url ? ' project-link' : ''}`,
+          href: project.url,
+          target: project.url ? '_blank' : undefined,
+          rel: project.url ? 'noopener noreferrer' : undefined,
+          'aria-label': project.url ? `Open ${project.title} live app` : undefined
+        }, <>
           <div className="project-number">0{index + 1}</div>
           <div className="project-arrow">↗</div>
           <h3 className="project-title">{project.title}</h3>
@@ -40,7 +48,8 @@ const Projects = () => {
               <span key={langIndex} className="project-language">{language}</span>
             ))}
           </div>
-        </div>
+          {project.url && <span className="project-visit">Visit site <span aria-hidden="true">↗</span></span>}
+        </>)
       ))}
     </div>
     </FadeInSection>
