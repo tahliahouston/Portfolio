@@ -3,15 +3,21 @@ import "../styles/JobList.css";
 
 const jobs = [
   {
-    title: "Software Developer",
+    title: "Full-stack Developer",
+    company: "RNR",
+    description: "Optimised dashboard data loading by 40%, redesigned the business UI/UX, worked on WhatsApp (Meta) integrations, managed the RNR Assist App project, and provided technical support.",
+    duration: "AUGUST 2025 - PRESENT"
+  },
+  {
+    title: "Junior Software Developer",
     company: "OOGI LABS",
-    description: "Researched and developed applications(Web, iOS & Android) for a fleet management system that uses AI technology to aid in Driver and Vehicle safety.",
-    duration: "JANUARY 2023 - Present"
+    description: "Developed and enhanced a fleet management system, automated testing through Azure, added geofence push notifications, and built machine-learning features for driver and vehicle identification.",
+    duration: "2023 - JULY 2025"
   },
   {
     title: "Front-end Developer & Database Administrator",
-    company: "TREE",
-    description: "Created a SaaS solution with a team of 5 developers for an NGO to handle paperwork digitally.",
+    company: "SKYETOP",
+    description: "Developed an offline-capable system that reduced paperwork by 70% for more than 200 teachers, with seamless data storage and retrieval for areas without internet access.",
     duration: "JANUARY 2022 - DECEMBER 2022"
   }
 ];

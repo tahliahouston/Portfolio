@@ -19,8 +19,8 @@ class About extends React.Component {
   render() {
     const one = (
       <p>
-        I am currently a <b>Software Developer</b> at
-        Oogi Labs, working in the Software Development team. 
+        I am currently a <b>Full-stack Developer</b> at
+        RNR, building and improving business applications and integrations.
         At the same time, I am undertaking a
         part-time <b> Bachelor of Honours Computing </b>at
         <a href="https://www.unisa.ac.za/"> University of South Africa</a>.
@@ -39,7 +39,7 @@ class About extends React.Component {
       "Python",
       "React.js",
       "Java",
-      "Javascript",
+      "TypeScript",
       "C#"
     ];
 
