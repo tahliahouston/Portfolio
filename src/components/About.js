@@ -47,7 +47,8 @@ class About extends React.Component {
       <div id="about">
         <FadeInSection>
           <div className="section-header ">
-          <h1 className="about-heading">/ about me</h1>
+          <p className="section-kicker">01 — A little context</p>
+          <h1 className="about-heading">about me<span>.</span></h1>
           </div>
           <div className="about-content">
             <div className="about-description">
@@ -56,7 +57,7 @@ class About extends React.Component {
               <ul className="tech-stack">
                 {tech_stack.map(function (tech_item, i) {
                   return (
-                    <FadeInSection delay={`${i + 1}00ms`}>
+                    <FadeInSection key={tech_item} delay={`${i + 1}00ms`}>
                       <li>{tech_item}</li>
                     </FadeInSection>
                   );

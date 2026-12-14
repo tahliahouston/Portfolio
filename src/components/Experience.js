@@ -22,7 +22,8 @@ class Experience extends React.Component {
       <div id="experience">
         <FadeInSection>
           <div className="section-header ">
-          <h1 className="about-heading">/ experience</h1>
+          <p className="section-kicker">02 — Where I've worked</p>
+          <h1 className="about-heading">experience<span>.</span></h1>
           </div>
           <JobList></JobList>
         </FadeInSection>

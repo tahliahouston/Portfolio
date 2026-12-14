@@ -24,12 +24,15 @@ const Projects = () => {
   return (<div id='projects'>
     <FadeInSection>
     <div className='section-header'>
-    <h1 className="about-heading">/ projects</h1>
+    <p className="section-kicker">03 — Selected work</p>
+    <h1 className="about-heading">things i've built<span>.</span></h1>
     </div>
     <div className="projects-container">
         
       {projects.map((project, index) => (
         <div key={index} className="project-tile">
+          <div className="project-number">0{index + 1}</div>
+          <div className="project-arrow">↗</div>
           <h3 className="project-title">{project.title}</h3>
           <p className="project-description">{project.description}</p>
           <div className="project-languages">

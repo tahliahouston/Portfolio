@@ -6,25 +6,20 @@ import Experience from './components/Experience';
 import NavBar from './components/NavBar';
 import Projects from './components/Projects';
 import Credits from './components/Credit';
-import SplashCursor from './components/SplashCursor';
 
 function App() {
   return (
-    <div>
-      <SplashCursor />
+    <div className="site-shell">
+      <div className="ambient ambient-one" aria-hidden="true" />
+      <div className="ambient ambient-two" aria-hidden="true" />
+      <div className="page-grid" aria-hidden="true" />
       <NavBar />
-      <div id="intro">
+      <main>
         <Intro />
-      </div>
-      <div id="about">
         <About />
-      </div>
-      <div id="experience">
         <Experience />
-      </div>
-      <div id="projects">
         <Projects />
-      </div>
+      </main>
       <Credits />
     </div>
   );
